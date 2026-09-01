@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Calculadora</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="app.js"></script>
+</head>
+<body>
+    <div class="contenedor">
+        <h2>Mini Calculadora</h2>
+        <input type="number" id="n1" placeholder="Primer número">
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">×</option>
+            <option value="/">÷</option>
+        </select>
+        <input type="number" id="n2" placeholder="Segundo número">
+        <button type="button" id="action">Calcular</button>
+        <p>Resultado: <span id="resultado"></span></p>
+        <h3>Historial</h3>
+        <ul id="historial"></ul>
+    </div>
+</body>
+</html>
