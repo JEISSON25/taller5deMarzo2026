@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Directorio de Usuarios - EX1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Usuarios registrados</h1>
+    <input type="text" id="buscar" placeholder="Buscar por nombre..." autocomplete="off" />
+  </header>
+
+  <main>
+    <table id="tablaUsuarios">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Empresa</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <p id="sinResultados" style="display:none;">No hay usuarios que coincidan con la búsqueda.</p>
+
+    <aside id="panelDetalle" class="oculto">
+      <button id="cerrarPanel">X</button>
+      <h3 id="dNombre"></h3>
+      <p><b>Tel:</b> <span id="dTelefono"></span></p>
+      <p><b>Dirección:</b> <span id="dDireccion"></span></p>
+    </aside>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

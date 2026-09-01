@@ -1,0 +1,60 @@
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.caja {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 15px;
+  margin-top: 25px;
+}
+
+input, select, button {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #34495e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#salida {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+#salida.ok {
+  color: green;
+}
+
+#salida.mal {
+  color: crimson;
+}
+
+#listaHistorial {
+  padding-left: 18px;
+  font-size: 13px;
+  max-height: 150px;
+  overflow-y: auto;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Calculadora de temu - EX2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="caja">
+    <h1>Calculadora de temu</h1>
+
+    <form id="formCalc">
+      <input type="number" id="valorA" placeholder="Primer número" step="any" />
+      <input type="number" id="valorB" placeholder="Segundo número" step="any" />
+      <select id="tipoOp">
+        <option value="suma">Sumar</option>
+        <option value="resta">Restar</option>
+        <option value="mult">Multiplicar</option>
+        <option value="div">Dividir</option>
+      </select>
+      <button type="submit">Calcular</button>
+    </form>
+
+    <div id="salida"></div>
+
+    <h2>Historial</h2>
+    <ol id="listaHistorial"></ol>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
