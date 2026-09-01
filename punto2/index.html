@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Actualización del ejercicio 2 -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <!-- CDN actualizado de jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+</head>
+<body>
+    <form id="calc-form">
+        <p>Ingrese la operacion a realizar, (+,-,*,/)</p>
+        <input id="operacion" type="text" placeholder="+">
+
+        <div>
+            <input id="numero1" type="number" placeholder="Número 1">
+            <input id="numero2" type="number" placeholder="Número 2">
+
+            <!-- Se agregó el id="accion" -->
+            <button id="accion" type="button">Calcular</button>
+            
+            <input id="resultado" type="text" readonly placeholder="Resultado">          
+        </div>
+
+    </form>
+
+    
+<script src="script.js"></script>
+
+</body>
+</html>

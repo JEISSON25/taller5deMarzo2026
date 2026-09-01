@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios</title>
+
+```
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Axios -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        background-color: #f4f4f4;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    .contenedor {
+        max-width: 1000px;
+        margin: auto;
+        background-color: white;
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    #filtro {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        box-sizing: border-box;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+
+    th {
+        background-color: #333;
+        color: white;
+    }
+
+    tbody tr {
+        cursor: pointer;
+    }
+
+    tbody tr:hover {
+        background-color: #f0f0f0;
+    }
+
+    #detalleUsuario {
+        display: none;
+        margin-top: 25px;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        background-color: #fafafa;
+    }
+
+    #cerrarDetalle {
+        padding: 8px 15px;
+        border: none;
+        background-color: #d9534f;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    #cerrarDetalle:hover {
+        background-color: #c9302c;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<div class="contenedor">
+
+    <h1>Lista de Usuarios</h1>
+
+    <input
+        type="text"
+        id="filtro"
+        placeholder="Buscar usuario por nombre..."
+    >
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Empresa</th>
+            </tr>
+        </thead>
+
+        <tbody id="tablaUsuarios">
+            <!-- Los usuarios serán cargados mediante JavaScript -->
+        </tbody>
+    </table>
+
+    <div id="detalleUsuario">
+
+        <h2>Detalle del usuario</h2>
+
+        <p>
+            <strong>Teléfono:</strong>
+            <span id="telefonoUsuario"></span>
+        </p>
+
+        <p>
+            <strong>Dirección:</strong>
+            <span id="direccionUsuario"></span>
+        </p>
+
+        <button id="cerrarDetalle">
+            Cerrar
+        </button>
+
+    </div>
+
+</div>
+
+<!-- JavaScript propio -->
+<script src="script.js"></script>
+```
+
+</body>
+</html>
