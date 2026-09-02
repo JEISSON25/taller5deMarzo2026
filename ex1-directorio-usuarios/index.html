@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="text/javascript" src="app.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Directorio de Usuarios</title>
+</head>
+<body>
+    <div class="search-container">
+        <h1>USERS   </h1>
+        <input type="text" placeholder="Search user" id="searchUser">
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col" id="name"><span>Name</span></th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Company</th>
+                </tr>
+            </thead>
+            <tbody id="usersTable">
+
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
