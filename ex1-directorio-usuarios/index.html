@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de usuarios desde API</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.8/axios.min.js"></script>
+    <script type="text/javascript" src="app.js"></script>
+</head>
+<body>
+    <div id="filtrar">
+        <input type="text" id="filtro" placeholder="Filtrar por nombre..." />
+    </div>
+    <br>
+    <div id="resultado">
+        <table id="tabla-usuarios">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Empresa</th>
+                </tr>
+            </thead>
+            <tbody id="tbody-usuarios">
+            </tbody>
+        </table>
+    </div>
+    <br>
+    <div id="detalle" style="display:none;">
+        <h3 id="detalle-nombre"></h3>
+        <p>Teléfono: <span id="detalle-telefono"></span></p>
+        <p>Dirección: <span id="detalle-direccion"></span></p>
+        <button id="cerrar-detalle">Cerrar</button>
+    </div>
+    <br>
+    <div id="controles">
+        <input type="button" id="obtener" value="Listar Usuarios" />
+    </div>
+</body>
+</html>
