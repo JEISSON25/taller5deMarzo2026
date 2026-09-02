@@ -1,0 +1,25 @@
+/* Estilo simple, no es lo que evalúa el taller pero deja la calculadora presentable */
+body {
+font-family: sans-serif;
+max-width: 350px;
+margin: 40px auto;
+}
+
+label {
+display: block;
+margin-top: 10px;
+}
+
+input, select, button {
+width: 100%;
+padding: 8px;
+margin-top: 4px;
+}
+
+#message.error { color: red; }
+#message.ok { color: green; }
+
+#result {
+font-size: 22px;
+font-weight: bold;
+}

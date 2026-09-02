@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini Calculadora Segura</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Mini Calculadora Segura</h1>
+
+    <form id="formCalculadora">
+
+        <input
+            type="number"
+            id="numero1"
+            placeholder="Primer número"
+            step="any"
+        >
+
+        <input
+            type="number"
+            id="numero2"
+            placeholder="Segundo número"
+            step="any"
+        >
+
+        <select id="operacion">
+
+            <option value="+">Sumar</option>
+            <option value="-">Restar</option>
+            <option value="*">Multiplicar</option>
+            <option value="/">Dividir</option>
+
+        </select>
+
+        <button type="submit">
+            Calcular
+        </button>
+
+    </form>
+
+    <h2>Resultado</h2>
+
+    <div id="resultado"></div>
+
+    <h2>Historial</h2>
+
+    <ul id="historial"></ul>
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script><script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+</body>
+
+</html>
